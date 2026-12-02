@@ -1,0 +1,15 @@
+.footer
+{
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background: #ecf0f1;
+    height: 40px;
+    text-align: center;
+    line-height: 40px;
+}
+.bg-color
+{
+   height: 100vh;
+   background: linear-gradient(to top,cyan,blue);
+}
